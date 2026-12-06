@@ -108,7 +108,8 @@ Currently, the main purpose of the GUI is to illustrate the basic functionalitie
 
 <br> 
 
-## *(c) AlexP: 2025*
+## *(c) AlexP: 2025* 
+### *PS: Triplet-API currently (2026) in the making!*
 
 <br> 
 
