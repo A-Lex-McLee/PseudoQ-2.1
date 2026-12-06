@@ -1,5 +1,4 @@
-# PseudoQ v2.1 <br> 
-<span style="font-size: 24px; font-weight: normal;">(AlexP, 2025)</span>
+# PseudoQ v2.1 <br> <span style="font-size: 24px; font-weight: normal;">(AlexP, 2025)</span>
 
 
 ### Sudoku is really fun $-$ but it's also really hard, in fact, it is NP hard! 
